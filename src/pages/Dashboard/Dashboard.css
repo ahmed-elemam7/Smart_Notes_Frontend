@@ -1,0 +1,3 @@
+.snw-stat-icon { width:48px; height:48px; border-radius:12px; display:inline-flex; align-items:center; justify-content:center; background:rgba(79,70,229,.1); font-size:1.4rem; }
+[data-theme="dark"] .snw-stat-icon { background: rgba(129,140,248,.18); }
+.snw-stat-value { font-size: 1.6rem; font-weight: 700; }

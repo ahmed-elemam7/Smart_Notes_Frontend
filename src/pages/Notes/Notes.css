@@ -1,0 +1,9 @@
+.snw-notes-page .pagination .page-link { color: var(--snw-primary); }
+.snw-notes-page .pagination .active .page-link { background: var(--snw-primary); border-color: var(--snw-primary); }
+.snw-notes-empty .btn {
+  padding: 0.5rem 0.9rem;
+  border-radius: 10px;
+  font-weight: 600;
+  box-shadow: none;
+}
+.snw-notes-empty .btn i { margin-right: 0.35rem; }

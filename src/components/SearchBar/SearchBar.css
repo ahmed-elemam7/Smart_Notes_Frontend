@@ -1,0 +1,3 @@
+.snw-searchbar .input-group-text { background: var(--snw-surface); border-color: var(--snw-border); color: var(--snw-muted); }
+.snw-searchbar .form-control { background: var(--snw-surface); color: var(--snw-text); border-color: var(--snw-border); }
+.snw-clear { cursor: pointer; }

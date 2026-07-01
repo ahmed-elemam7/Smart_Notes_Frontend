@@ -1,0 +1,36 @@
+.snw-note-card { transition: transform .15s ease, box-shadow .15s ease; }
+.snw-note-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(20,24,50,.1); }
+.snw-note-title { font-weight: 600; }
+.snw-badge { background: rgba(79,70,229,.12) !important; color: var(--snw-primary) !important; font-weight: 600; }
+[data-theme="dark"] .snw-badge { background: rgba(129,140,248,.18) !important; color: var(--snw-primary) !important; }
+
+/* Tag styling */
+.snw-tag { background: rgba(16, 185, 129, .12) !important; color: var(--snw-success) !important; font-weight: 600; }
+[data-theme="dark"] .snw-tag { background: rgba(52, 211, 153, .18) !important; color: var(--snw-success) !important; }
+
+/* Pin button styling */
+.snw-pin-btn {
+  border: none;
+  background: transparent;
+  padding: 0.25rem;
+  line-height: 1;
+  transition: transform 0.15s ease;
+}
+.snw-pin-btn:hover {
+  transform: scale(1.1);
+}
+.snw-pin-btn .bi-pin-fill {
+  color: #ffc107;
+}
+.snw-pin-btn .bi-pin {
+  color: #6c757d;
+}
+
+/* Pinned note card styling */
+.snw-note-pinned {
+  border: 2px solid rgba(255, 193, 7, 0.5) !important;
+  box-shadow: 0 2px 8px rgba(255, 193, 7, 0.15);
+}
+.snw-note-pinned:hover {
+  box-shadow: 0 8px 24px rgba(255, 193, 7, 0.25);
+}

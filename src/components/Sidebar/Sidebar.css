@@ -1,0 +1,2 @@
+.snw-sidebar { position: sticky; top: 88px; }
+@media (max-width: 991.98px) { .snw-sidebar { position: static; } }

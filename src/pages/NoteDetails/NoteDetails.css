@@ -1,0 +1,14 @@
+.snw-note-details { max-width: 860px; margin: 0 auto; }
+.snw-note-content { white-space: pre-wrap; line-height: 1.7; font-size: 1.05rem; }
+.snw-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--snw-primary);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.snw-back-button:hover {
+  color: var(--snw-primary-hover);
+  text-decoration: none;
+}

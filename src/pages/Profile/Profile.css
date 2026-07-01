@@ -1,0 +1,269 @@
+/* Profile Page Container */
+.snw-profile {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+  font-family: 'Outfit', 'Inter', -apple-system, sans-serif;
+}
+
+/* Profile Card - Styled to match global .snw-card */
+.snw-profile-card {
+  background: var(--snw-surface) !important;
+  color: var(--snw-text) !important;
+  border: 1px solid var(--snw-border) !important;
+  box-shadow: var(--snw-shadow);
+  border-radius: 18px !important;
+  overflow: hidden;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.snw-profile-card .card-body {
+  padding: 2rem !important;
+}
+
+@media (min-width: 768px) {
+  .snw-profile-card .card-body {
+    padding: 3rem !important;
+  }
+}
+
+/* Header Section */
+.snw-profile-hero {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.04) 0%, rgba(236, 72, 153, 0.04) 100%);
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  border: 1px solid var(--snw-border);
+  margin-bottom: 2rem;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+[data-theme="dark"] .snw-profile-hero {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.08) 0%, rgba(236, 72, 153, 0.06) 100%);
+  border-color: rgba(99, 102, 241, 0.25);
+  box-shadow: inset 0 0 20px rgba(99, 102, 241, 0.03);
+}
+
+.snw-profile-hero-content {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.snw-profile-hero-content h4 {
+  font-weight: 850;
+  letter-spacing: -0.5px;
+  margin-bottom: 0.25rem;
+}
+
+.snw-profile-email {
+  font-weight: 500;
+  color: var(--snw-muted) !important;
+}
+
+/* Avatar Section */
+.snw-profile-avatar-wrapper {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  border: 4px solid var(--snw-surface);
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+[data-theme="dark"] .snw-profile-avatar-wrapper {
+  border-color: rgba(99, 102, 241, 0.3);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.snw-profile-avatar-wrapper:hover {
+  transform: scale(1.05);
+}
+
+.snw-profile-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.snw-profile-avatar-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #ec4899 100%);
+  color: #fff;
+  font-size: 2.25rem;
+  font-weight: 800;
+}
+
+.snw-profile-avatar-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.6);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.5rem;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.snw-profile-avatar-wrapper:hover .snw-profile-avatar-overlay {
+  opacity: 1;
+}
+
+/* Profile Badge */
+.snw-profile-badge {
+  font-size: 0.75rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+/* Profile View Mode */
+.snw-profile-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.snw-profile-field {
+  padding: 1.25rem;
+  background: var(--snw-bg);
+  border-radius: 16px;
+  border: 1px solid var(--snw-border);
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.3s ease;
+}
+
+.snw-profile-field:hover {
+  transform: translateY(-2px);
+  border-color: var(--snw-primary);
+}
+
+.snw-profile-field-icon {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  margin-bottom: 0.75rem;
+  font-size: 1.1rem;
+}
+
+/* Edit / Save Button */
+.snw-profile-edit-btn,
+.snw-profile-btn {
+  border-radius: 12px !important;
+  font-weight: 700 !important;
+  padding: 0.75rem 1.5rem !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.snw-profile-edit-btn,
+.btn-primary.snw-profile-btn {
+  background: linear-gradient(135deg, #4f46e5, #6366f1) !important;
+  border: none !important;
+  color: #fff !important;
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.25) !important;
+}
+
+.snw-profile-edit-btn:hover,
+.btn-primary.snw-profile-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(79, 70, 229, 0.4) !important;
+}
+
+/* Form Section Header */
+.snw-profile-form-section {
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  background: var(--snw-bg);
+  border: 1px solid var(--snw-border);
+  margin-bottom: 1.5rem;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.snw-profile-form-section h6 {
+  color: var(--snw-text);
+  font-weight: 800;
+  margin: 0;
+}
+
+/* Form Inputs */
+.snw-profile-input {
+  background-color: var(--snw-surface) !important;
+  border: 1px solid var(--snw-border) !important;
+  border-radius: 12px !important;
+  padding: 0.75rem 1rem !important;
+  color: var(--snw-text) !important;
+  font-size: 0.95rem !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease !important;
+}
+
+[data-theme="dark"] .snw-profile-input {
+  background-color: #11142a !important; /* Matches form-control style in main.css for dark mode */
+}
+
+.snw-profile-input:focus {
+  border-color: var(--snw-primary) !important;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2) !important;
+}
+
+/* Cancel Button */
+.btn-outline-secondary.snw-profile-btn {
+  border: 1px solid var(--snw-border) !important;
+  color: var(--snw-text) !important;
+  background: transparent !important;
+}
+
+.btn-outline-secondary.snw-profile-btn:hover {
+  background: var(--snw-bg) !important;
+  border-color: var(--snw-text) !important;
+}
+
+/* Spin Animation for Loading */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.bi-arrow-repeat.spin {
+  display: inline-block;
+  animation: spin 1s linear infinite;
+}
+
+/* Fix colors for form labels and text-muted */
+.snw-profile label,
+.snw-profile .form-label {
+  color: var(--snw-text) !important;
+}
+
+.snw-profile .text-muted {
+  color: var(--snw-muted) !important;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 576px) {
+  .snw-profile-stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .snw-profile-avatar-wrapper {
+    width: 100px;
+    height: 100px;
+  }
+}

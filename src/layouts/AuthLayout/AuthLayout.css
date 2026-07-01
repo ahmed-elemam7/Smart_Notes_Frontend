@@ -1,0 +1,9 @@
+.snw-auth-layout { min-height: 100vh; display:flex; flex-direction:column;
+  background: radial-gradient(1200px 600px at 10% -10%, rgba(79,70,229,.12), transparent 60%),
+              radial-gradient(900px 500px at 110% 110%, rgba(245,158,11,.10), transparent 60%),
+              var(--snw-bg);
+}
+.snw-auth-header { display:flex; justify-content:space-between; align-items:center; padding: 1rem 1.5rem; }
+.snw-auth-brand { display:flex; align-items:center; gap:.5rem; font-weight:700; color: var(--snw-text); text-decoration:none; }
+.snw-auth-main { flex: 1; padding: 2rem 1rem 4rem; }
+.snw-auth-card { width: 100%; max-width: 440px; }
